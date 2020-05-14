@@ -1,7 +1,20 @@
 ## AIButton
 
 Example:
-`<AIButton>Foo</AIButton>`
+```javascript
+<AIButton
+  name="openModalFoo"
+  color="danger"
+  editable={false}
+  icon="plus-circle"
+  googleAnalytics={{
+    register: true,
+    category: "Modals",
+    action: "Open Modal",
+    label: "Launch Foo Modal",
+  }}
+/>;
+```
 
 ### `type` : String
 | Value | Notes | Default | Examples |
@@ -21,6 +34,13 @@ Example:
 | Value | Notes | Default | Examples |
 | ------------- | ------------- | ------------- | ------------- |
 | value| `String`. Text in button | `""` | `"Foo"` |
+
+***
+
+### `editable` : String
+| Value | Notes | Default | 
+| ------------- | ------------- | ------------- | 
+| editable| `Boolean`. Can the customer change it? | `false` |
 
 ***
 
