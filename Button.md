@@ -5,6 +5,7 @@ Example:
 <AIButton
   name="openModalFoo"
   color="danger"
+  value="Change Foo"
   editable={false}
   icon="plus-circle"
   googleAnalytics={{
