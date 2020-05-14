@@ -17,6 +17,13 @@ Example:
 
 ***
 
+### `value` : String
+| Value | Notes | Default | Examples |
+| ------------- | ------------- | ------------- | ------------- |
+| value| `String`. Text in button | `""` | `"Foo"` |
+
+***
+
 ### `size` : String
 | Value | Notes | Default | Examples |
 | ------------- | ------------- | ------------- | ------------- |
@@ -56,8 +63,8 @@ Example:
 | Value | Notes | Default |
 | ------------- | ------------- | ------------- |
 | args.register | `Boolean`. Do you want to register the button click? | `false` |
-| args.category| `String`. Defines the Google Analytics category  | "Button click" |
-| args.action| `String`. Defines the Google Analytics action name | "Unnamed action" |
-| args.label| `String`. Defines the Google Analytics label for the action | "" |
+| args.category| `String`. Defines the Google Analytics category  | `"Button click"` |
+| args.action| `String`. Defines the Google Analytics action name | `"Unnamed action"` |
+| args.label| `String`. Defines the Google Analytics label for the action | `""` |
 | args.value| `String`. Defines the Google Analytics value for the action | `0` |
 
